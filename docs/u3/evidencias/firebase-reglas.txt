@@ -1,0 +1,31 @@
+✔ authorized student writes and a second member reads the same inventory record (497.128197ms)
+[2026-12-08T22:53:25.288Z]  @firebase/database: FIREBASE WARNING: set at /inventario_unidad3/a failed: permission_denied
+✔ secure proposal rejects unauthenticated clients (55.959232ms)
+[2026-12-08T22:53:25.341Z]  @firebase/database: FIREBASE WARNING: set at /inventario_unidad3/a failed: permission_denied
+[2026-12-08T22:53:25.346Z]  @firebase/database: FIREBASE WARNING: set at /volcan/members/stranger failed: permission_denied
+✔ authenticated nonmember cannot read, write, or grant membership (44.926938ms)
+[2026-12-08T22:53:25.380Z]  @firebase/database: FIREBASE WARNING: set at /inventario_unidad3/a failed: permission_denied
+✔ record ID must match the generated child key (33.846901ms)
+[2026-12-08T22:53:25.418Z]  @firebase/database: FIREBASE WARNING: set at /inventario_unidad3/a failed: permission_denied
+[2026-12-08T22:53:25.431Z]  @firebase/database: FIREBASE WARNING: set at /inventario_unidad3/a failed: permission_denied
+[2026-12-08T22:53:25.447Z]  @firebase/database: FIREBASE WARNING: set at /inventario_unidad3/a failed: permission_denied
+[2026-12-08T22:53:25.464Z]  @firebase/database: FIREBASE WARNING: set at /inventario_unidad3/a failed: permission_denied
+✔ database rejects zero, negative, fractional and oversized quantities (83.527733ms)
+[2026-12-08T22:53:25.505Z]  @firebase/database: FIREBASE WARNING: set at /inventario_unidad3/a failed: permission_denied
+[2026-12-08T22:53:25.512Z]  @firebase/database: FIREBASE WARNING: set at /inventario_unidad3/a failed: permission_denied
+[2026-12-08T22:53:25.515Z]  @firebase/database: FIREBASE WARNING: set at /inventario_unidad3/a failed: permission_denied
+[2026-12-08T22:53:25.518Z]  @firebase/database: FIREBASE WARNING: set at /inventario_unidad3/a failed: permission_denied
+✔ required fields, limits and unexpected fields are checked (54.504291ms)
+[2026-12-08T22:53:25.566Z]  @firebase/database: FIREBASE WARNING: set at /inventario_unidad3/a failed: permission_denied
+[2026-12-08T22:53:25.568Z]  @firebase/database: FIREBASE WARNING: set at /inventario_unidad3/a failed: permission_denied
+✔ records cannot be overwritten or deleted by app clients under secure proposal (49.465225ms)
+[2026-12-08T22:53:25.604Z]  @firebase/database: FIREBASE WARNING: set at /productos/a failed: permission_denied
+✔ list reads require at most 50 records and unrelated paths are denied (35.899617ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 1120.960363

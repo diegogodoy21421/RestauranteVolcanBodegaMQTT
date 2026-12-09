@@ -1,0 +1,12 @@
+// Optional local network integration tests. Never changes production app certificates.
+allprojects {
+    tasks.withType(Test).configureEach {
+        systemProperty 'volcan.networkTests', System.getProperty('volcan.networkTests', 'false')
+        systemProperty 'volcan.firebaseNetworkTests', System.getProperty('volcan.firebaseNetworkTests', 'false')
+        systemProperty 'http.nonProxyHosts', 'localhost|127.*|[::1]'
+        if (System.getProperty('volcan.testTrustStore')) {
+            systemProperty 'javax.net.ssl.trustStore', System.getProperty('volcan.testTrustStore')
+            systemProperty 'javax.net.ssl.trustStorePassword', 'changeit'
+        }
+    }
+}

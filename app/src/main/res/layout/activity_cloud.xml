@@ -1,0 +1,53 @@
+<?xml version="1.0" ?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <com.google.android.material.card.MaterialCardView style="@style/ConnectedCard" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="18dp">
+            <TextView style="@style/ConnectedCaption" android:text="@string/cloud_kicker"/>
+            <TextView style="@style/ConnectedTitle" android:text="@string/cloud_title"/>
+            <TextView style="@style/ConnectedCaption" android:text="@string/cloud_intro"/>
+            <TextView style="@style/ConnectedCaption" android:text="@string/cloud_status" android:id="@+id/cloudStatus"/>
+            <ProgressBar android:id="@+id/cloudProgress" style="?android:attr/progressBarStyleHorizontal" android:layout_width="match_parent" android:layout_height="4dp" android:indeterminate="true" android:visibility="gone"/>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView style="@style/ConnectedCard" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="18dp">
+            <TextView style="@style/ConnectedTitle" android:text="@string/cloud_account"/>
+            <TextView style="@style/ConnectedCaption" android:text="@string/cloud_account_help"/>
+            <com.google.android.material.textfield.TextInputLayout style="@style/ConnectedField" android:hint="@string/hint_cloudUrl">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/cloudUrl" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textUri" android:maxLength="250" android:saveEnabled="true" android:importantForAutofill="auto"/>
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.checkbox.MaterialCheckBox android:id="@+id/cloudUseAccount" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/cloud_optional_auth"/>
+            <LinearLayout android:id="@+id/cloudCredentials" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:visibility="gone">
+                <com.google.android.material.textfield.TextInputLayout style="@style/ConnectedField" android:hint="@string/hint_cloudEmail">
+                    <com.google.android.material.textfield.TextInputEditText android:id="@+id/cloudEmail" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textEmailAddress" android:maxLength="150" android:saveEnabled="true" android:importantForAutofill="auto"/>
+                </com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.textfield.TextInputLayout style="@style/ConnectedField" android:hint="@string/hint_cloudPassword" app:endIconMode="password_toggle">
+                    <com.google.android.material.textfield.TextInputEditText android:id="@+id/cloudPassword" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textPassword" android:maxLength="128" android:saveEnabled="false" android:importantForAutofill="no"/>
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+            <com.google.android.material.button.MaterialButton style="@style/ConnectedButton" android:id="@+id/cloudLogin" android:text="@string/button_cloudLogin"/>
+            <com.google.android.material.button.MaterialButton style="@style/ConnectedButton" android:id="@+id/cloudLogout" android:text="@string/button_cloudLogout" app:backgroundTint="@color/volcan_soft" android:textColor="@color/volcan_primary"/>
+            <TextView style="@style/ConnectedCaption" android:text="@string/cloud_session" android:id="@+id/cloudSession"/>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView style="@style/ConnectedCard" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="18dp">
+            <TextView style="@style/ConnectedTitle" android:text="@string/cloud_form"/>
+            <com.google.android.material.textfield.TextInputLayout style="@style/ConnectedField" android:hint="@string/hint_requestProduct">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/requestProduct" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textCapSentences" android:maxLength="100" android:saveEnabled="true" android:importantForAutofill="auto"/>
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout style="@style/ConnectedField" android:hint="@string/hint_requestQuantity">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/requestQuantity" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="number" android:maxLength="6" android:saveEnabled="true" android:importantForAutofill="auto"/>
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.button.MaterialButton style="@style/ConnectedButton" android:id="@+id/cloudSave" android:text="@string/button_cloudSave"/>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView style="@style/ConnectedCard" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="18dp">
+            <TextView style="@style/ConnectedTitle" android:text="@string/cloud_list"/>
+            <TextView style="@style/ConnectedCaption" android:text="@string/cloud_list_help"/>
+            <com.google.android.material.button.MaterialButton style="@style/ConnectedButton" android:id="@+id/cloudLoad" android:text="@string/button_cloudLoad" app:backgroundTint="@color/volcan_soft" android:textColor="@color/volcan_primary"/>
+            <LinearLayout android:id="@+id/cloudRecords" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"/>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

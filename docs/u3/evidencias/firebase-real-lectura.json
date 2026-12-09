@@ -1,0 +1,15 @@
+{
+  "project": "proyectobodega-176a7",
+  "database_url": "https://proyectobodega-176a7-default-rtdb.firebaseio.com",
+  "path": "inventario_unidad3",
+  "schema": [
+    "id",
+    "nombre",
+    "cantidad",
+    "timestamp"
+  ],
+  "existing_records_read": true,
+  "write_test": "BLOCKED_BY_AUTOMATIC_REVIEW",
+  "rules_changed": false,
+  "temporary_record_absent": true
+}

@@ -1,0 +1,6 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="cl.santotomas.restaurantevolcan.ui.ConnectedScreensTest" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-12-08T22:53:36" hostname="8725bfb7add4" time="8.201">
+  <testcase name="mqttFormRetainsDraftAndRejectsInvalidConnection" classname="cl.santotomas.restaurantevolcan.ui.ConnectedScreensTest" time="6.785" />
+  <testcase name="cloudDraftSurvivesRotationAndCannotSaveWithoutConnection" classname="cl.santotomas.restaurantevolcan.ui.ConnectedScreensTest" time="1.035" />
+  <testcase name="dashboardIncludesBothIndividualModules" classname="cl.santotomas.restaurantevolcan.ui.ConnectedScreensTest" time="0.381" />
+  </testsuite>

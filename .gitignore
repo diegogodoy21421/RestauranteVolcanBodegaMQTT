@@ -1,0 +1,17 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+app/build/
+# Configuración de la aplicación del grupo; distribuir solo con autorización del equipo.
+/app/google-services.json
+
+# Herramientas y pruebas locales
+node_modules/
+.firebase/
+*-debug.log
+*.log

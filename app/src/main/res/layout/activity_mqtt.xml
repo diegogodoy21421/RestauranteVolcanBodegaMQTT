@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+    <com.google.android.material.card.MaterialCardView style="@style/ConnectedCard" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="18dp">
+            <TextView style="@style/ConnectedCaption" android:text="@string/mqtt_kicker"/>
+            <TextView style="@style/ConnectedTitle" android:text="@string/mqtt_title"/>
+            <TextView style="@style/ConnectedCaption" android:text="@string/mqtt_intro"/>
+            <TextView style="@style/ConnectedCaption" android:text="@string/mqtt_status" android:id="@+id/mqttStatus"/>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView style="@style/ConnectedCard" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="18dp">
+            <TextView style="@style/ConnectedTitle" android:text="@string/mqtt_connect_title"/>
+            <com.google.android.material.textfield.TextInputLayout style="@style/ConnectedField" android:hint="@string/hint_mqttBroker">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/mqttBroker" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textUri" android:maxLength="250" android:saveEnabled="true" android:importantForAutofill="auto"/>
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.textfield.TextInputLayout style="@style/ConnectedField" android:hint="@string/hint_mqttTopic">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/mqttTopic" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="text" android:maxLength="200" android:saveEnabled="true" android:importantForAutofill="auto"/>
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.button.MaterialButton style="@style/ConnectedButton" android:id="@+id/mqttConnect" android:text="@string/button_mqttConnect"/>
+            <com.google.android.material.button.MaterialButton style="@style/ConnectedButton" android:id="@+id/mqttDisconnect" android:text="@string/button_mqttDisconnect" app:backgroundTint="@color/volcan_soft" android:textColor="@color/volcan_primary"/>
+            <TextView style="@style/ConnectedCaption" android:text="@string/mqtt_channel_help"/>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView style="@style/ConnectedCard" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="18dp">
+            <TextView style="@style/ConnectedTitle" android:text="@string/mqtt_publish_title"/>
+            <com.google.android.material.textfield.TextInputLayout style="@style/ConnectedField" android:hint="@string/hint_mqttMessage">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/mqttMessage" android:layout_width="match_parent" android:layout_height="wrap_content" android:inputType="textCapSentences|textMultiLine" android:maxLength="1000" android:saveEnabled="true" android:importantForAutofill="auto"/>
+            </com.google.android.material.textfield.TextInputLayout>
+            <com.google.android.material.button.MaterialButton style="@style/ConnectedButton" android:id="@+id/mqttSend" android:text="@string/button_mqttSend"/>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+    <com.google.android.material.card.MaterialCardView style="@style/ConnectedCard" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginBottom="16dp">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="18dp">
+            <TextView style="@style/ConnectedTitle" android:text="@string/mqtt_inbox"/>
+            <TextView style="@style/ConnectedCaption" android:text="@string/mqtt_inbox_help"/>
+            <com.google.android.material.button.MaterialButton style="@style/ConnectedButton" android:id="@+id/mqttClear" android:text="@string/button_mqttClear" app:backgroundTint="@color/volcan_soft" android:textColor="@color/volcan_primary"/>
+            <LinearLayout android:id="@+id/mqttRecords" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical"/>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+</LinearLayout>

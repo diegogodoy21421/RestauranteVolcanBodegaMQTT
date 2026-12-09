@@ -1,0 +1,69 @@
+{
+  "fecha": "2026-12-08",
+  "version": "1.3.1",
+  "project_configurado": "proyectobodega-176a7",
+  "ruta": "inventario_unidad3",
+  "firebase_real_lectura": "Verificada via HTTPS; sin modificar registros existentes ni reglas",
+  "firebase_real_escritura": "Verificada vía REST HTTPS tras autorización explícita: creación de un registro ficticio, lectura, eliminación y confirmación de ausencia. Sin modificar datos existentes ni reglas.",
+  "android_jvm": [
+    {
+      "name": "cl.santotomas.restaurantevolcan.connectivity.InputRulesTest",
+      "tests": "4",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.005"
+    },
+    {
+      "name": "cl.santotomas.restaurantevolcan.ui.ConnectedScreensTest",
+      "tests": "3",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "8.201"
+    },
+    {
+      "name": "cl.santotomas.restaurantevolcan.ui.FirebaseNetworkTest",
+      "tests": "1",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "1.05"
+    },
+    {
+      "name": "cl.santotomas.restaurantevolcan.ui.MqttNetworkTest",
+      "tests": "1",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "1.456"
+    },
+    {
+      "name": "cl.santotomas.restaurantevolcan.ui.RedesignFlowTest",
+      "tests": "12",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "4.995"
+    },
+    {
+      "name": "cl.santotomas.restaurantevolcan.ui.reports.StockReportTest",
+      "tests": "2",
+      "failures": "0",
+      "errors": "0",
+      "skipped": "0",
+      "time": "0.0"
+    }
+  ],
+  "total_android_jvm": 23,
+  "reglas_propuesta_segura_no_publicada": {
+    "tests": 8,
+    "passed": 8,
+    "failed": 0
+  },
+  "lint": {
+    "Warning": 169
+  },
+  "telefono_fisico": "No probado en este entorno",
+  "firebase_real_telefono": "Pendiente de demostración en dispositivo físico"
+}

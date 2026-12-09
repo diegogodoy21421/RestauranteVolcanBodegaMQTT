@@ -1,0 +1,12 @@
+{
+  "name": "volcan-u3-local-tests",
+  "private": true,
+  "scripts": {
+    "test": "cd ../.. && firebase emulators:exec --only auth,database --project demo-volcan \"node --test tests/firebase/rules.test.cjs\""
+  },
+  "devDependencies": {
+    "firebase-tools": "14.10.1",
+    "@firebase/rules-unit-testing": "4.0.1",
+    "firebase": "11.10.0"
+  }
+}

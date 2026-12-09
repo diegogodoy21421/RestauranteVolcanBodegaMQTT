@@ -1,0 +1,4 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="cl.santotomas.restaurantevolcan.ui.MqttNetworkTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-08T22:53:46" hostname="8725bfb7add4" time="1.456">
+  <testcase name="twoWayMessagingRotationAndDisconnectWithTlsBroker" classname="cl.santotomas.restaurantevolcan.ui.MqttNetworkTest" time="1.456" />
+  </testsuite>

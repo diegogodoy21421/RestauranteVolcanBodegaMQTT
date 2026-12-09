@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<testsuite name="cl.santotomas.restaurantevolcan.ui.RedesignFlowTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-12-08T22:53:47" hostname="8725bfb7add4" time="4.995">
+  <testcase name="pdfPickerUsesFilteredSnapshotAndSurvivesRotation" classname="cl.santotomas.restaurantevolcan.ui.RedesignFlowTest" time="0.525" />
+  <testcase name="returningToMovementsIncludesNewCatalogProducts" classname="cl.santotomas.restaurantevolcan.ui.RedesignFlowTest" time="0.418" />
+  <testcase name="searchUpdatesImmediatelyAndSurvivesRecreation" classname="cl.santotomas.restaurantevolcan.ui.RedesignFlowTest" time="0.503" />
+  <testcase name="darkThemeRendersAndProductNameRemainsReadable" classname="cl.santotomas.restaurantevolcan.ui.RedesignFlowTest" time="0.256" />
+  <testcase name="movementUpdatesStockAndRejectsInsufficientExit" classname="cl.santotomas.restaurantevolcan.ui.RedesignFlowTest" time="0.207" />
+  <testcase name="loginValidatesAndPassesUserToDashboard" classname="cl.santotomas.restaurantevolcan.ui.RedesignFlowTest" time="0.169" />
+  <testcase name="allModulesLaunchAndRender" classname="cl.santotomas.restaurantevolcan.ui.RedesignFlowTest" time="1.46" />
+  <testcase name="productFormCreatesBarcodeAndPreservesHistoryWhenDisabled" classname="cl.santotomas.restaurantevolcan.ui.RedesignFlowTest" time="0.442" />
+  <testcase name="mapsOpensConfiguredAddressWithoutLocationPermission" classname="cl.santotomas.restaurantevolcan.ui.RedesignFlowTest" time="0.077" />
+  <testcase name="reportFiltersAndRestores" classname="cl.santotomas.restaurantevolcan.ui.RedesignFlowTest" time="0.517" />
+  <testcase name="bottomNavigationPreservesCurrentUser" classname="cl.santotomas.restaurantevolcan.ui.RedesignFlowTest" time="0.171" />
+  <testcase name="movementDraftSurvivesRotation" classname="cl.santotomas.restaurantevolcan.ui.RedesignFlowTest" time="0.247" />
+  </testsuite>

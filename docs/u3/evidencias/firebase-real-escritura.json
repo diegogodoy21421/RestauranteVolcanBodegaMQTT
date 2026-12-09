@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-08T23:00:32.495555+00:00",
+  "project": "proyectobodega-176a7",
+  "path": "inventario_unidad3",
+  "temporary_key": "verificacion_diego_81f727c157644a629460ff0821bdeab7",
+  "write": true,
+  "read": true,
+  "cleanup": true,
+  "protocol": "REST HTTPS",
+  "group_rules_modified": false,
+  "existing_records_modified": false,
+  "authorization": "Explicit user approval in this conversation",
+  "absence_confirmed": true
+}

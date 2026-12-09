@@ -1,0 +1,20 @@
+<resources>
+    <color name="volcan_primary">#79CCB8</color>
+    <color name="volcan_primary_dark">#163F37</color>
+    <color name="volcan_secondary">#C77554</color>
+    <color name="volcan_background">#101C1A</color>
+    <color name="volcan_surface">#1A2A26</color>
+    <color name="volcan_text_primary">#E7F2EC</color>
+    <color name="volcan_text_secondary">#A6BEB5</color>
+    <color name="volcan_border">#354A43</color>
+    <color name="volcan_soft">#263F35</color>
+    <color name="volcan_header_soft">#C8E6DE</color>
+    <color name="volcan_success">#79CCB8</color>
+    <color name="volcan_warning">#F1C57F</color>
+    <color name="volcan_warning_soft">#403423</color>
+    <color name="volcan_danger">#F3A5A5</color>
+    <color name="volcan_danger_soft">#462B2B</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+<color name="volcan_on_primary">#103D33</color>
+</resources>

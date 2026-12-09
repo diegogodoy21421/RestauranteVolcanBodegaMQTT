@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Copiar la URL exacta de Realtime Database. No es la URL de la consola. -->
+    <!-- Si google-services.json incluye firebase_url puede quedar vacío. -->
+    <string name="volcan_database_url" translatable="false">https://proyectobodega-176a7-default-rtdb.firebaseio.com</string>
+    <string name="volcan_database_path" translatable="false">inventario_unidad3</string>
+    <string name="volcan_mqtt_broker" translatable="false">ssl://test.mosquitto.org:8886</string>
+    <string name="volcan_mqtt_topic" translatable="false">volcan/bodega/grupo/solicitudes</string>
+</resources>
